@@ -74,6 +74,10 @@
     footer { background:#1b1512; color:#cdbfae; padding:35px 5vw; text-align:center; font-size:.85rem; }
     footer strong { display:block; color:var(--gold-light); font:1.6rem var(--serif); margin-bottom:7px; }
     footer a { color:var(--gold-light); text-decoration:none; }
+    /* Display the supplied banner artwork without a tint or text layer. */
+    header { min-height:0; aspect-ratio:2093 / 1020; background: url('images/ED14FE12-D6B2-4A50-B88F-BB791BDBDCC1.png') center / 100% 100% no-repeat; }
+    header:before, header:after { display:none; }
+    .hero-inner { display:none; }
     @media (max-width:760px) {
       .topbar { justify-content:center; text-align:center; }
       .nav-inner { flex-direction:column; padding:13px 0 15px; gap:9px; }
