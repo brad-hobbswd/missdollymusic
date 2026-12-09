@@ -89,6 +89,40 @@
       .section { padding:65px 6vw; }
       .quote-card { padding:30px; }
     }
+  
+    /* Keep the complete original banner visible at every viewport width. */
+    header { display:block; width:100%; min-height:0; height:auto; aspect-ratio:2093 / 1020; background-position:center; background-size:100% 100%; }
+    .hero-inner { display:none; }
+    header:before, header:after { display:none; }
+ 
+    /* Responsive layout safeguards for phones, tablets, laptops, and desktops. */
+    html { width:100%; max-width:100%; overflow-x:clip; }
+    body { width:100%; max-width:100%; overflow-x:clip; }
+    img, video, iframe, svg { max-width:100%; }
+    p, li, a, h1, h2, h3 { overflow-wrap:anywhere; }
+    .nav-inner, .section-inner, .content { min-width:0; }
+    @media (max-width: 900px) {
+      .nav-inner { width: min(100% - 32px, 100%); }
+      .nav-links { flex-wrap:wrap; justify-content:center; }
+      .intro-grid { grid-template-columns:minmax(0, 1fr); }
+      .feature-grid { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+      .music-panel { grid-template-columns:minmax(0, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .topbar { flex-wrap:wrap; justify-content:center; text-align:center; padding:10px 16px; letter-spacing:.07em; }
+      .nav-inner { width:calc(100% - 28px); }
+      .nav-links { width:100%; gap:10px 14px; }
+      .nav-links a { font-size:.68rem; }
+      .brand { font-size:1.15rem; }
+      .section, main { padding-left:18px; padding-right:18px; }
+      .feature-grid { grid-template-columns:minmax(0, 1fr); }
+      .actions, .social-links { gap:10px; }
+      .button, .social-links a { max-width:100%; white-space:normal; text-align:center; }
+      .content { width:calc(100% - 28px); padding:24px 18px; }
+      .legal-hero { padding:46px 18px; }
+      footer { padding-left:18px; padding-right:18px; }
+    }
+
   </style>
 </head>
 <body>
